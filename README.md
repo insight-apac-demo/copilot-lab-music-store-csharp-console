@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This lab is designed to help you get started with GitHub Copilot by exploring its capabilities and features. You will build a simple .NET Core console application for a music store, using Copilot to generate code snippets, sample data, refactor code, write tests, and more.
+This lab helps you get started with GitHub Copilot by exploring practical workflows in VS Code. You will build a .NET 8 console application for a music store, using Copilot to generate code, create sample data, refactor logic, write tests, and document the project.
 
 The goal is to familiarize yourself with GitHub Copilot and understand how it can assist you in writing code more efficiently. Apply your learnings to real-world application development scenarios.
 
@@ -48,7 +48,7 @@ Note that you may be blocked from using the Copilot extension due to Firewall or
 You can also use **Codespaces** to run the lab in the cloud:
 
 1. Fork this repository to your GitHub account.
-2. Click on the "Open in Codespaces" button at the top of the repository.
+2. Open the repository page, select **Code**, then open the **Codespaces** tab and create a new codespace.
 3. The Copilot extension is already installed in the Codespace. You may need to sign in to your GitHub account to activate the extension.
 
 ![image](./media/474979958-8f0799d2-ec1f-4b8e-9f5a-16f8d0bc2611.png)

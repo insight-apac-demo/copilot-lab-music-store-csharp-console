@@ -18,7 +18,12 @@ namespace MusicStore
             return _repository.Albums;
         }
 
-        public Album GetAlbumById(int id)
+        public Album? GetAlbum(int id)
+        {
+            return GetAlbumById(id);
+        }
+
+        public Album? GetAlbumById(int id)
         {
             return _repository.Albums.FirstOrDefault(a => a.Id == id);
         }
@@ -58,16 +63,31 @@ namespace MusicStore
 
         public List<Album> SearchAlbumsByTitle(string title)
         {
+            if (string.IsNullOrWhiteSpace(title))
+            {
+                return new List<Album>();
+            }
+
             return _repository.Albums.Where(a => a.Title.Equals(title, StringComparison.OrdinalIgnoreCase)).ToList();
         }
 
         public List<Album> SearchAlbumsByArtist(string artist)
         {
+            if (string.IsNullOrWhiteSpace(artist))
+            {
+                return new List<Album>();
+            }
+
             return _repository.Albums.Where(a => a.Artist.Equals(artist, StringComparison.OrdinalIgnoreCase)).ToList();
         }
 
         public List<Album> SearchAlbumsByGenre(string genreName)
-        {           
+        {
+            if (string.IsNullOrWhiteSpace(genreName))
+            {
+                return new List<Album>();
+            }
+
             return _repository.Albums.Where(a => a.Genre.Name.Equals(genreName, StringComparison.OrdinalIgnoreCase)).ToList();
         }
     }
