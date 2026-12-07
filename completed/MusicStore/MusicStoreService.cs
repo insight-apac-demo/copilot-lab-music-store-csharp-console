@@ -18,7 +18,7 @@ namespace MusicStore
             return _repository.Albums;
         }
 
-        public Album GetAlbumById(int id)
+        public Album GetAlbum(int id)
         {
             return _repository.Albums.FirstOrDefault(a => a.Id == id);
         }
